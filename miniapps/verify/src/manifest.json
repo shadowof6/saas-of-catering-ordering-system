@@ -1,0 +1,22 @@
+{
+  "name": "商家核销端",
+  "appid": "",
+  "description": "商家独立小程序模板 · 核销端（选券类型 / 签到查看 / 券核销 / 手发积分）",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "minified": true
+    },
+    "usingComponents": true
+  },
+  "vueVersion": "3",
+  "h5": {
+    "router": {
+      "base": "/verify-h5/"
+    }
+  }
+}

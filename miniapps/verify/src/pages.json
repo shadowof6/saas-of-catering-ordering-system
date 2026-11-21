@@ -1,0 +1,11 @@
+{
+  "pages": [
+    { "path": "pages/login/index", "style": { "navigationBarTitleText": "核销端登录" } },
+    { "path": "pages/verify/index", "style": { "navigationBarTitleText": "券核销" } },
+    { "path": "pages/records/index", "style": { "navigationBarTitleText": "核销记录" } }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#ffffff"
+  }
+}

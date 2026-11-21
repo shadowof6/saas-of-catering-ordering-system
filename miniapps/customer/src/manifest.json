@@ -1,0 +1,22 @@
+{
+  "name": "商家点餐（顾客端）",
+  "appid": "",
+  "description": "商家独立小程序模板 · 顾客端（扫码点餐 / 储值 / 活动）",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "minified": true
+    },
+    "usingComponents": true
+  },
+  "vueVersion": "3",
+  "h5": {
+    "router": {
+      "base": "/h5/"
+    }
+  }
+}
